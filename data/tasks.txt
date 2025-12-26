@@ -1,0 +1,2 @@
+Study Java;Basics;2025-12-29;false
+Build Todo App;JavaFX project;2026-01-05;false
